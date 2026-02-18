@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic[email]
+httpx
+pytest
+aiofiles
+sqlalchemy
+alembic
+python-dotenv
